@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap');
+
+:root {
+  --bg: #0b0e1f;
+  --bg-2: #111531;
+  --card: #161b3a;
+  --card-2: #1c2247;
+  --border: #262c56;
+  --text: #eef0fb;
+  --text-dim: #9aa1c9;
+  --blue: #2f6fed;
+  --blue-dark: #1f4fc4;
+  --green: #1f8a52;
+  --green-dark: #166a3f;
+  --red: #a83b3b;
+  --red-dark: #832c2c;
+  --accent: #7fd4ff;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 50% -10%, #1a2050 0%, var(--bg) 55%);
+  font-family: 'Manrope', sans-serif;
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.phone {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg-2);
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  padding: 16px 28px;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #141936, #111531);
+}
+.topbar-title {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+.ver { font-size: 11px; color: var(--text-dim); font-weight: 600; }
+
+.feed {
+  flex: 1;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 28px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Katta ekranlarda: chap tomonda navigatsiya, o'ngda kontent */
+@media (min-width: 900px) {
+  .feed {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+      "hero panel"
+      "msg  panel"
+      "nav  panel";
+    gap: 20px;
+    align-items: start;
+  }
+  .hero-card { grid-area: hero; }
+  .msg-card  { grid-area: msg; }
+  .btn-grid  { grid-area: nav; grid-template-columns: 1fr 1fr; }
+  .panel     { grid-area: panel; min-height: calc(100vh - 140px); }
+}
+
+.hero-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  text-align: center;
+  padding-bottom: 14px;
+}
+.hero-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+.hero-name {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: 2px;
+  margin-top: 8px;
+  background: linear-gradient(90deg, #fff, var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero-sub {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--text-dim);
+  margin-top: 2px;
+}
+
+.msg-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px 10px;
+}
+.msg-line { margin: 6px 0; font-size: 14px; }
+.msg-line.quoted {
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+  color: var(--text-dim);
+}
+.msg-time {
+  display: block;
+  text-align: right;
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 6px;
+}
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.tile {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 10px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+.tile:hover { filter: brightness(1.08); }
+.tile:active { transform: scale(0.97); }
+.tile-blue { background: linear-gradient(180deg, var(--blue), var(--blue-dark)); }
+.tile-green { background: linear-gradient(180deg, var(--green), var(--green-dark)); }
+.tile-red { background: linear-gradient(180deg, var(--red), var(--red-dark)); }
+.tile.active { outline: 2px solid var(--accent); }
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  min-height: 120px;
+}
+.panel h2 {
+  font-family: 'Sora', sans-serif;
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+.empty-state {
+  color: var(--text-dim);
+  font-size: 13px;
+  text-align: center;
+  padding: 24px 8px;
+}
+
+/* Profil */
+.stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+.stat-box {
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 6px;
+  text-align: center;
+}
+.stat-box .num { font-family: 'Sora', sans-serif; font-size: 20px; font-weight: 800; }
+.stat-box .label { font-size: 11px; color: var(--text-dim); margin-top: 2px; }
+.progress-track {
+  height: 8px;
+  border-radius: 6px;
+  background: var(--card-2);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--blue), var(--accent));
+}
+
+/* Qidiruv / forma */
+.form-row { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
+input[type="text"], input[type="file"] {
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: var(--text);
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+}
+input[type="text"]:focus { outline: 1.5px solid var(--accent); }
+.btn-primary {
+  background: linear-gradient(180deg, var(--blue), var(--blue-dark));
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn-primary:hover { filter: brightness(1.08); }
+
+/* Ro'yxat kartalari */
+.anime-list { display: flex; flex-direction: column; gap: 10px; }
+@media (min-width: 900px) {
+  .anime-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+  }
+}
+.anime-card {
+  display: flex;
+  gap: 10px;
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 8px;
+  align-items: center;
+}
+.anime-poster {
+  width: 52px; height: 72px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #0e1330;
+  flex-shrink: 0;
+}
+.anime-info { flex: 1; min-width: 0; }
+.anime-name { font-weight: 700; font-size: 14px; }
+.anime-date { font-size: 11px; color: var(--text-dim); }
+.anime-actions { display: flex; gap: 6px; }
+.mini-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+}
+.mini-btn.toggle { background: var(--blue); }
+.mini-btn.del { background: var(--red); }
+
+/* Yordam */
+.help-item { margin: 10px 0; font-size: 13px; line-height: 1.5; color: var(--text-dim); }
+.help-item b { color: var(--text); }
+
+@media (max-width: 380px) {
+  .btn-grid { gap: 8px; }
+  .tile { font-size: 13px; padding: 12px 8px; }
+}

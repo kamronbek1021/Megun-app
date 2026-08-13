@@ -1,0 +1,17 @@
+{
+  "name": "mugen-anime-tracker",
+  "version": "1.0.0",
+  "description": "Shaxsiy anime kuzatuv ilovasi (MUGEN) va uning Telegram boti",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "bot": "node bot.js",
+    "deploy": "node production.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}

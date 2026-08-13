@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MUGEN — Shaxsiy Anime Kuzatuv</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="phone">
+    <header class="topbar">
+      <div class="topbar-title">
+        <span class="dot"></span>
+        MUGEN <span class="ver">• Personal 1.0</span>
+      </div>
+    </header>
+
+    <main class="feed">
+
+      <section class="hero-card">
+        <img class="hero-img" src="assets/mascot.png" alt="MUGEN qahramoni" />
+        <div class="hero-name">MUGEN</div>
+        <div class="hero-sub">CHEKSIZ ANIME ARXIVI</div>
+      </section>
+
+      <section class="msg-card">
+        <p class="msg-line">( -&gt;⚡&lt;- ) MUGEN ga xush kelibsiz</p>
+        <p class="msg-line quoted">🎬 Jami anime: <b id="q-total">0</b></p>
+        <p class="msg-line quoted">✅ Ko'rilgan: <b id="q-watched">0</b> &nbsp; ⏳ Ko'rilmagan: <b id="q-unwatched">0</b></p>
+        <span class="msg-time" id="clock"></span>
+      </section>
+
+      <nav class="btn-grid">
+        <button class="tile tile-blue" data-view="profile">👤 Profilim</button>
+        <button class="tile tile-blue" data-view="search">🔍 Qidiruv</button>
+        <button class="tile tile-green" data-view="watched">✅ Ko'rilganlar</button>
+        <button class="tile tile-red" data-view="unwatched">⏳ Ko'rilmaganlar</button>
+        <button class="tile tile-blue" data-view="timeline">🕒 Xronologiya</button>
+        <button class="tile tile-blue" data-view="help">❓ Yordam</button>
+      </nav>
+
+      <section class="panel" id="panel">
+        <!-- dinamik kontent shu yerga chiqadi -->
+      </section>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

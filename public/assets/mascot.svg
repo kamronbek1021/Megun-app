@@ -1,0 +1,72 @@
+<svg viewBox="0 0 500 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#5b8cff" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#2f4bb3" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0b0f2a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131a3a"/>
+      <stop offset="100%" stop-color="#0a0e24"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f6fb"/>
+      <stop offset="100%" stop-color="#c7cdea"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#232a52"/>
+      <stop offset="100%" stop-color="#161b38"/>
+    </linearGradient>
+    <linearGradient id="blindfoldGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7fd4ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7fd4ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#7fd4ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="500" height="420" fill="url(#bg)"/>
+  <circle cx="250" cy="160" r="230" fill="url(#aura)"/>
+
+  <!-- energy rings -->
+  <circle cx="250" cy="170" r="150" fill="none" stroke="#4c6fe0" stroke-opacity="0.25" stroke-width="1.5"/>
+  <circle cx="250" cy="170" r="185" fill="none" stroke="#4c6fe0" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- shoulders / jacket -->
+  <path d="M110 420 C120 300 175 250 250 250 C325 250 380 300 390 420 Z" fill="url(#jacket)"/>
+  <path d="M180 420 C185 340 210 300 250 300 C290 300 315 340 320 420 Z" fill="#0e1330"/>
+
+  <!-- collar -->
+  <path d="M205 268 L250 305 L295 268 L275 250 L250 262 L225 250 Z" fill="#3a4680"/>
+
+  <!-- neck -->
+  <rect x="228" y="228" width="44" height="42" rx="14" fill="#e7c9ab"/>
+
+  <!-- head -->
+  <ellipse cx="250" cy="175" rx="78" ry="86" fill="#f0d4b8"/>
+
+  <!-- hair back -->
+  <path d="M172 150 C160 90 200 40 250 40 C300 40 340 90 328 150 C320 110 300 90 275 100 C260 78 240 78 225 100 C200 90 180 110 172 150 Z" fill="url(#hair)"/>
+  <!-- hair spikes -->
+  <path d="M182 96 C178 70 196 48 214 44 C204 62 202 82 206 100 Z" fill="url(#hair)"/>
+  <path d="M250 40 C246 22 252 10 262 6 C258 22 258 36 260 48 Z" fill="url(#hair)"/>
+  <path d="M318 96 C322 70 304 48 286 44 C296 62 298 82 294 100 Z" fill="url(#hair)"/>
+
+  <!-- blindfold -->
+  <rect x="168" y="158" width="164" height="34" rx="10" fill="#11162f"/>
+  <rect x="168" y="171" width="164" height="6" fill="url(#blindfoldGlow)"/>
+  <circle cx="216" cy="174" r="3.5" fill="#bfe9ff"/>
+  <circle cx="284" cy="174" r="3.5" fill="#bfe9ff"/>
+
+  <!-- blindfold strap -->
+  <path d="M168 168 L120 150" stroke="#11162f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M332 168 L380 150" stroke="#11162f" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- subtle smirk -->
+  <path d="M232 215 C242 222 258 222 268 215" stroke="#a9795a" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- floating rune particles -->
+  <circle cx="95" cy="120" r="3" fill="#7fd4ff"/>
+  <circle cx="410" cy="140" r="2.5" fill="#7fd4ff"/>
+  <circle cx="120" cy="260" r="2" fill="#7fd4ff"/>
+  <circle cx="395" cy="250" r="3" fill="#7fd4ff"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "anime": [
+    {
+      "id": 1,
+      "name": "Blue Look (Ko'k zindon)",
+      "poster": "/uploads/poster_1786591883212.jpg",
+      "watched": true,
+      "addedAt": "2026-08-13T03:31:23.255Z"
+    }
+  ],
+  "nextId": 2
+}
