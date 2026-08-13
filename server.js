@@ -1,5 +1,7 @@
 // server.js — MUGEN shaxsiy anime kuzatuv ilovasining backend serveri.
 require("dotenv").config();
+require("./bot");
+
 const express = require("express");
 const multer = require("multer");
 const path = require("path");
