@@ -1,4 +1,4 @@
-# ⚡KANMI - Anime Kuzatuv Tizimi
+# ⚡Megun - Anime Kuzatuv Tizimi
 
 Bu yerda siz ko'rgan va ko'rmagan anime'laringizni bitta joyda
 kuzatib borasiz. Ilovada qo'shgan anime botda ham, botda qo'shgan anime
