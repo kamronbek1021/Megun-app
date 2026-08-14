@@ -1,7 +1,6 @@
-# ⚡ MUGEN — Shaxsiy Anime Kuzatuv Tizimi
+# ⚡KANMI - Anime Kuzatuv Tizimi
 
-Kawaii botining tuzilishidan ilhomlangan, lekin **faqat sizga tegishli** shaxsiy
-ilova + Telegram bot. Ko'rgan va ko'rmagan anime'laringizni bitta joyda
+Bu yerda siz ko'rgan va ko'rmagan anime'laringizni bitta joyda
 kuzatib borasiz. Ilovada qo'shgan anime botda ham, botda qo'shgan anime
 ilovada ham ko'rinadi — ikkalasi bitta `data.json` faylini ishlatadi.
 
@@ -117,9 +116,3 @@ mugen-app/
 > bu normal holat. Shuningdek bepul rejada fayl tizimi vaqti-vaqti bilan
 > tozalanishi mumkin — agar `data.json` va posterlar doimiy saqlanishi muhim
 > bo'lsa, keyinchalik pullik "Persistent Disk" qo'shish kerak bo'ladi.
-
-## Eslatma
-
-Bu ilova to'liq shaxsiy foydalanish uchun mo'ljallangan — tashqi foydalanuvchilar,
-to'lov tizimi yoki reklama yo'q. `data.json` faylini zaxira nusxalab yuring —
-barcha anime ma'lumotlaringiz shu yerda saqlanadi.
